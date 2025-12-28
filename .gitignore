@@ -1,0 +1,6 @@
+# AI Models
+models/*.onnx
+models/*.pt
+models/*.weights
+__pycache__/
+.venv/
